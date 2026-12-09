@@ -6,7 +6,7 @@ site_description: >-
 
 # Repository
 repo_name: harryjhin/blog
-repo_url: https://github.com/harryjhin/blog
+repo_url: https://github.com/jujinhyeon/blog
 
 # Configuration
 theme:
@@ -82,7 +82,7 @@ extra:
             using our <a href="..." target="_blank" rel="noopener">feedback form</a>.
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/harryjhin
+      link: https://github.com/jujinhyeon
 
 # Extensions
 markdown_extensions:
